@@ -1,7 +1,6 @@
 ---
-
-layout: research
-
+layout: redirect
 title: "Research"
-
+redirect_to: "/#research"
+sitemap: false
 ---
