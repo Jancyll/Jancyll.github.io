@@ -252,6 +252,11 @@ h1, h2, h3, h4, h5 {
   font-size: 0.88rem;
 }
 
+.course-syllabus {
+  font-size: 0.85rem;
+  margin-left: 0.25rem;
+}
+
 /* ===== CV ===== */
 .cv-download {
   display: inline-block;

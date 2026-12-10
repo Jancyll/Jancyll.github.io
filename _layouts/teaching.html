@@ -8,21 +8,21 @@ layout: default
   <div class="teaching-group">
     <h4 class="subsection-title">The College of Wooster</h4>
     {% for course in site.data.courses.wooster_instructor %}
-      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span></div>
+      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span>{% if course.syllabus %} <a class="course-syllabus" href="{{ course.syllabus | relative_url }}" target="_blank" rel="noopener">[Syllabus]</a>{% endif %}</div>
     {% endfor %}
   </div>
 
   <div class="teaching-group">
     <h4 class="subsection-title">Georgia Institute of Technology — Instructor</h4>
     {% for course in site.data.courses.instructor %}
-      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span></div>
+      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span>{% if course.syllabus %} <a class="course-syllabus" href="{{ course.syllabus | relative_url }}" target="_blank" rel="noopener">[Syllabus]</a>{% endif %}</div>
     {% endfor %}
   </div>
 
   <div class="teaching-group">
     <h4 class="subsection-title">Georgia Institute of Technology — Teaching Assistant</h4>
     {% for course in site.data.courses.teaching_assistant %}
-      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span></div>
+      <div class="course-item">{{ course.name }} <span class="course-term">— {{ course.term }}</span>{% if course.syllabus %} <a class="course-syllabus" href="{{ course.syllabus | relative_url }}" target="_blank" rel="noopener">[Syllabus]</a>{% endif %}</div>
     {% endfor %}
   </div>
 </div>

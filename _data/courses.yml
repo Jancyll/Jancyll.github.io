@@ -1,16 +1,21 @@
 wooster_instructor:
   - name: "Principles of Economics"
     term: "Fall 2024/2025, Spring 2025/2026"
+    syllabus: "/courses/ECON101_FA26_Syllabus_JL.pdf"
   - name: "Quantitative Methods"
     term: "Fall 2024, Spring 2025/2026"
+    syllabus: "/courses/ECON%2011000%20SP25%20Syllabus%20JL.pdf"
   - name: "Environmental and Resource Economics"
     term: "Fall 2025"
+    syllabus: "/courses/ECON240_FA25_Syllabus_JL.pdf"
   - name: "Advanced Econometrics"
     term: "Fall 2026"
+    syllabus: "/courses/ECON310_FA26_Syllabus_JL.pdf"
 
 instructor:
   - name: "Economics and Policy"
     term: "Summer 2022, Spring 2023, Spring 2024"
+    syllabus: "/courses/ECON2100_Syllabus_Spring2024_JL_v1.pdf"
 
 teaching_assistant:
   - name: "ECON 4180 Game Theory"
